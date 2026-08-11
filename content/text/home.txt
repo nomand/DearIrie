@@ -1,4 +1,5 @@
 photo: IrieHobsonvilleFogDawn.webp
+footer:form
 ---
 
 Irie is a 33' cutter rigged, full keel custom built Tahitiana.
@@ -6,15 +7,15 @@ She is 12 tonnes, made of steel, with a beautifully crafted teak interior.
 Irie is a heavy displacement expedition style sailboat designed for high latitude sailing.
 The legend has it that it was built for a trip to Antarctica.
 
-```
+---
+
 Irie is currently for sale and looking for a new owner.
 Located in a liveaboard boatyard in Whangarei, New Zealand.
-```
 
-- [Boat specs](specifications)
+- [Boat specs](specs)
 - [Scope of work](refit)
 
-# Hayday
+# Heyday
 
 ![Irie Moored at Uquharts Bay](IrieMooredUquharts.webp)
 ![Irie Dusk at Sea](IrieDuskAtSea.webp)

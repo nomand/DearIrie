@@ -1,30 +1,41 @@
 photo:IrieHaulout2023.webp
+footer:form
 ---
 
 [TOC]
 
-## Deck
+Images on this page are 360 panoramic views. Drag to look around, zoom in and out using your device.
 
-### Cockpit
+## Cockpit
+
+New cockpit drain steel and two patches needs welding in.
+Old seats were screwed in from below. Those holes need filling in to make cockpit water-tight and seats re-built.
 
 !8(Irie360Cockpit.webp, autoLoad=true, yaw=183, pitch=-35, hfov=110)
 
-### Foredeck
+## Port
+
+Most of the problem rust areas are around companionway. Wooden hardware like hatch cover and rails were bolted through, requiring a massive ceiling disassembly to get to.
+I propose cutting out and welding a whole sheet in and mounting the cover and the wooden slider rails on stainless tabs instead, making it easy to take off for service.
+
+!8(Irie360Port.webp, autoLoad=true, yaw=30, pitch=-40)
+
+## Starboard
+
+!8(Irie360Starboard.webp, autoLoad=true, yaw=-200, pitch=-50)
+
+## Foredeck
 
 Bowsprit tube has rusted away underneath where it hovers above the deck (deck unaffected).
 Recommend fabricating a new bowsprit.
 
+Irie is equipped with a mechanical 2-speed manual winch Seatiger 555.
+
 !8(Irie360ForeDeck.webp, autoLoad=true, yaw=30, pitch=-40)
 
-### Port
-
-!8(Irie360Port.webp, autoLoad=true, yaw=30, pitch=-40)
-
-### Starboard
-
-!8(Irie360Starboard.webp, autoLoad=true, yaw=-200, pitch=-50)
-
 ## Companionway
+
+Galley has a working two burner stove and oven, fresh and salt water sinks with foot pumps. Ample storage for cooking equipment.
 
 !8(Irie360CompanionWay.webp, autoLoad=true, yaw=150, pitch=-20, hfov=120)
 
@@ -36,12 +47,14 @@ Recommend fabricating a new bowsprit.
 
 What otherwise would be a kid berth, is a massive storage area.
 
-!8(Irie360PitBerth.webp, autoLoad=true, yaw=45, pitch=-32)
+!8(Irie360PitBerth.webp, autoLoad=true, yaw=45, pitch=-32, preview=../../content/images/Irie360PitBerth_th.webp)
 
 ## Head
 
 The floor basin drains to bilge and needs a sump pump plumbed.
 A Rule sump pump is on board and ready to install.
+
+Saltwater intake seackock needs weldling
 
 !8(Irie360Head.webp, autoLoad=true, yaw=210, pitch=-35)
 
@@ -58,10 +71,12 @@ Vberth underwent a quality of life refit that includes:
 
 ## Engine
 
-Irie needs a new engine, driveshaft and associated fuel and exhaust plumbing.
+Irie needs a new engine, driveshaft and associated throttle controls fuel and exhaust plumbing.
 
 Engine access is phenomenal for a boat her size that makes it easy to look after.
 She previously had a 1998 Yanmar 3HMF 28hp inboard diesel.
+
+A brand new Beta30 is available for sale separately.
 
 Lasdrop Gen 1 1/4" Shaft | 2 1/4" Stern Tube dripless shaft seal is on board and ready to install.
 
@@ -70,6 +85,10 @@ Lasdrop Gen 1 1/4" Shaft | 2 1/4" Stern Tube dripless shaft seal is on board and
 
 ## Electrical
 
+Irie is equipped with a 440ah AGM battery bank made up of 2S2P 6V 220 cells purchased in May 2023.
+
 Irie needs a partial rewire to create a tidy layout, managed by a classic BlueSea systems electical switchboard.
 
 Refrigiration unit needs to be diagnosed for leaks. The compressor unit is operational, with a spare unit on board.
+
+___
